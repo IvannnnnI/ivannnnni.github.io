@@ -15,150 +15,151 @@
 @media(max-width:420px){.page-width{width:calc(100% - 34px)}.header-inner{width:calc(100% - 30px)}.hero h1{font-size:39px}.hero-intro{font-size:13px}.highlights{grid-template-columns:repeat(2,1fr)}.highlight:nth-child(2),.highlight:nth-child(4){border-right:0}.highlight:nth-child(3){border-right:1px solid var(--line)}.highlight:nth-child(4){padding-left:14px}.highlight:last-child{grid-column:1/-1;border-top:1px solid var(--line);padding-top:14px}.honor-grid{grid-template-columns:1fr 1fr}.internship-head{align-items:flex-start;flex-direction:column;gap:1px}.future-mark{display:none}}
 
 
+
 /* =========================================================
-   字体优化补丁：全部字体放大 2 倍
-   保留原页面布局、照片尺寸、颜色及中英文切换
+   字体优化补丁：在原有样式基础上放大至 1.4 倍
+   仅调整字体大小，不修改其他页面内容及布局
    ========================================================= */
 
 /* 全局基础字号 */
 body {
-  font-size: 32px;
+  font-size: 22.4px;
 }
 
 /* 顶部导航 */
-.brand-name strong { font-size: 30px; }
-.brand-name small { font-size: 20px; }
-.main-nav a { font-size: 26px; }
-.language-toggle { font-size: 24px; }
+.brand-name strong { font-size: 21px; }
+.brand-name small { font-size: 14px; }
+.main-nav a { font-size: 18.2px; }
+.language-toggle { font-size: 16.8px; }
 
 /* 首页个人信息 */
-.eyebrow { font-size: 22px; }
-.hero h1 { font-size: clamp(88px, 10.4vw, 132px); }
-.hero h1 span { font-size: clamp(54px, 6.2vw, 74px); }
-.hero-role { font-size: 32px; }
-.hero-intro { font-size: 31px; }
-.research-tags span { font-size: 23px; }
-.button { font-size: 24px; }
-.hero-meta { font-size: 23px; }
-.portrait-caption { font-size: 22px; }
+.eyebrow { font-size: 15.4px; }
+.hero h1 { font-size: clamp(61.6px, 7.28vw, 92.4px); }
+.hero h1 span { font-size: clamp(37.8px, 4.34vw, 51.8px); }
+.hero-role { font-size: 22.4px; }
+.hero-intro { font-size: 21.7px; }
+.research-tags span { font-size: 16.1px; }
+.button { font-size: 16.8px; }
+.hero-meta { font-size: 16.1px; }
+.portrait-caption { font-size: 15.4px; }
 
 /* 首页成果统计 */
-.highlight strong { font-size: 68px; }
-.highlight span { font-size: 24px; }
+.highlight strong { font-size: 47.6px; }
+.highlight span { font-size: 16.8px; }
 
 /* 各栏目标题与个人简介 */
-.section-number { font-size: 22px; }
+.section-number { font-size: 15.4px; }
 .section-heading h2,
-.future-copy h2 { font-size: 64px; }
-.section-heading > p { font-size: 24px; }
-.about-text p { font-size: 29px; }
-.about-text .section-lead { font-size: 32px; }
-.about-bottomline { font-size: 23px; }
+.future-copy h2 { font-size: 44.8px; }
+.section-heading > p { font-size: 16.8px; }
+.about-text p { font-size: 20.3px; }
+.about-text .section-lead { font-size: 22.4px; }
+.about-bottomline { font-size: 16.1px; }
 
 /* 教育经历 */
-.education-block h3 { font-size: 32px; }
-.education-date { font-size: 22px; }
-.education-item strong { font-size: 28px; }
-.education-item > span:not(.education-date) { font-size: 24px; }
-.education-item small { font-size: 22px; }
+.education-block h3 { font-size: 22.4px; }
+.education-date { font-size: 15.4px; }
+.education-item strong { font-size: 19.6px; }
+.education-item > span:not(.education-date) { font-size: 16.8px; }
+.education-item small { font-size: 15.4px; }
 
 /* 研究方向 */
-.research-index { font-size: 42px; }
-.research-item h3 { font-size: 32px; }
-.research-item p { font-size: 26px; }
+.research-index { font-size: 29.4px; }
+.research-item h3 { font-size: 22.4px; }
+.research-item p { font-size: 18.2px; }
 .research-summary strong,
-.research-summary span { font-size: 24px; }
+.research-summary span { font-size: 16.8px; }
 
 /* 学术成果与论文 */
-.publication-intro strong { font-size: 28px; }
-.publication-intro span { font-size: 24px; }
-.publication-group-heading > span { font-size: 36px; }
-.publication-group-heading h3 { font-size: 32px; }
-.pub-year { font-size: 36px; }
-.pub-title-row h4 { font-size: 30px; }
-.pub-status { font-size: 18px; }
-.pub-authors { font-size: 24px; }
-.pub-venue { font-size: 24px; }
-.pub-metric { font-size: 20px; }
+.publication-intro strong { font-size: 19.6px; }
+.publication-intro span { font-size: 16.8px; }
+.publication-group-heading > span { font-size: 25.2px; }
+.publication-group-heading h3 { font-size: 22.4px; }
+.pub-year { font-size: 25.2px; }
+.pub-title-row h4 { font-size: 21px; }
+.pub-status { font-size: 12.6px; }
+.pub-authors { font-size: 16.8px; }
+.pub-venue { font-size: 16.8px; }
+.pub-metric { font-size: 14px; }
 
 /* 科研项目 */
-.project-date { font-size: 30px; }
-.project-role { font-size: 20px; }
-.project-item h3 { font-size: 30px; }
-.project-item p { font-size: 24px; }
-.project-item small { font-size: 22px; }
+.project-date { font-size: 21px; }
+.project-role { font-size: 14px; }
+.project-item h3 { font-size: 21px; }
+.project-item p { font-size: 16.8px; }
+.project-item small { font-size: 15.4px; }
 
 /* 荣誉奖励与知识产权 */
-.honor-number { font-size: 70px; }
-.honor-item h3 { font-size: 28px; }
-.honor-item p { font-size: 22px; }
-.honor-note { font-size: 24px; }
-.patent-label { font-size: 20px; }
-.patent-entry h3 { font-size: 26px; }
-.patent-entry p { font-size: 22px; }
+.honor-number { font-size: 49px; }
+.honor-item h3 { font-size: 19.6px; }
+.honor-item p { font-size: 15.4px; }
+.honor-note { font-size: 16.8px; }
+.patent-label { font-size: 14px; }
+.patent-entry h3 { font-size: 18.2px; }
+.patent-entry p { font-size: 15.4px; }
 
 /* 经历与服务 */
-.subheading { font-size: 32px; }
-.internship-head h4 { font-size: 28px; }
-.internship-head span { font-size: 22px; }
-.internship-role { font-size: 22px; }
-.internship > p:last-child { font-size: 24px; }
-.service-block > p { font-size: 24px; }
-.service-tags span { font-size: 20px; }
+.subheading { font-size: 22.4px; }
+.internship-head h4 { font-size: 19.6px; }
+.internship-head span { font-size: 15.4px; }
+.internship-role { font-size: 15.4px; }
+.internship > p:last-child { font-size: 16.8px; }
+.service-block > p { font-size: 16.8px; }
+.service-tags span { font-size: 14px; }
 
 /* 页脚 */
-.future-copy p { font-size: 29px; }
-.future-mark { font-size: 90px; }
-.footer-inner h2 { font-size: 54px; }
-.footer-inner p { font-size: 24px; }
-.email-link { font-size: 28px; }
-.footer-right { font-size: 22px; }
-.footer-bottom { font-size: 20px; }
+.future-copy p { font-size: 20.3px; }
+.future-mark { font-size: 63px; }
+.footer-inner h2 { font-size: 37.8px; }
+.footer-inner p { font-size: 16.8px; }
+.email-link { font-size: 19.6px; }
+.footer-right { font-size: 15.4px; }
+.footer-bottom { font-size: 14px; }
 
-/* 平板及手机 */
+/* 平板及手机：同步调整字体，保留原有响应式结构 */
 @media (max-width: 980px) {
-  .main-nav a { font-size: 24px; }
-  .hero-intro { font-size: 30px; }
+  .main-nav a { font-size: 16.8px; }
+  .hero-intro { font-size: 21px; }
 }
 
 @media (max-width: 780px) {
-  .main-nav a { font-size: 28px; }
-  .hero h1 { font-size: 92px; }
-  .hero h1 span { font-size: 56px; }
-  .hero-role { font-size: 30px; }
-  .hero-intro { font-size: 30px; }
-  .research-tags span { font-size: 22px; }
-  .hero-meta { font-size: 22px; }
-  .highlight span { font-size: 23px; }
+  .main-nav a { font-size: 19.6px; }
+  .hero h1 { font-size: 64.4px; }
+  .hero h1 span { font-size: 39.2px; }
+  .hero-role { font-size: 21px; }
+  .hero-intro { font-size: 21px; }
+  .research-tags span { font-size: 15.4px; }
+  .hero-meta { font-size: 15.4px; }
+  .highlight span { font-size: 16.1px; }
   .section-heading h2,
-  .future-copy h2 { font-size: 54px; }
-  .about-text p { font-size: 28px; }
-  .about-text .section-lead { font-size: 30px; }
-  .education-item strong { font-size: 28px; }
-  .education-item > span:not(.education-date) { font-size: 24px; }
-  .research-item h3 { font-size: 30px; }
-  .research-item p { font-size: 25px; }
-  .pub-title-row h4 { font-size: 29px; }
+  .future-copy h2 { font-size: 37.8px; }
+  .about-text p { font-size: 19.6px; }
+  .about-text .section-lead { font-size: 21px; }
+  .education-item strong { font-size: 19.6px; }
+  .education-item > span:not(.education-date) { font-size: 16.8px; }
+  .research-item h3 { font-size: 21px; }
+  .research-item p { font-size: 17.5px; }
+  .pub-title-row h4 { font-size: 20.3px; }
   .pub-authors,
-  .pub-venue { font-size: 23px; }
-  .project-item h3 { font-size: 28px; }
-  .project-item p { font-size: 24px; }
-  .honor-item h3 { font-size: 26px; }
-  .internship-head h4 { font-size: 28px; }
+  .pub-venue { font-size: 16.1px; }
+  .project-item h3 { font-size: 19.6px; }
+  .project-item p { font-size: 16.8px; }
+  .honor-item h3 { font-size: 18.2px; }
+  .internship-head h4 { font-size: 19.6px; }
   .internship > p:last-child,
-  .service-block > p { font-size: 24px; }
-  .future-copy p { font-size: 28px; }
+  .service-block > p { font-size: 16.8px; }
+  .future-copy p { font-size: 19.6px; }
 }
 
 @media (max-width: 420px) {
-  .hero h1 { font-size: 82px; }
-  .hero h1 span { font-size: 52px; }
-  .hero-intro { font-size: 28px; }
+  .hero h1 { font-size: 57.4px; }
+  .hero h1 span { font-size: 36.4px; }
+  .hero-intro { font-size: 19.6px; }
   .section-heading h2,
-  .future-copy h2 { font-size: 50px; }
-  .about-text p { font-size: 27px; }
-  .about-text .section-lead { font-size: 29px; }
-  .research-item p { font-size: 24px; }
+  .future-copy h2 { font-size: 35px; }
+  .about-text p { font-size: 18.9px; }
+  .about-text .section-lead { font-size: 20.3px; }
+  .research-item p { font-size: 16.8px; }
   .pub-authors,
-  .pub-venue { font-size: 22px; }
+  .pub-venue { font-size: 15.4px; }
 }

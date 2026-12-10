@@ -58,7 +58,7 @@ body {
 
 /* 教育经历 */
 .education-block h3 { font-size: 24px; }
-.education-date { font-size: 16.5px; }
+.education-date { font-size: 18px; }
 .education-item strong { font-size: 21px; }
 .education-item > span:not(.education-date) {
   font-size: 20px;

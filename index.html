@@ -1,0 +1,189 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#102b4e">
+  <meta name="description" content="Jinyuan Ni — Ph.D. Candidate at Chongqing University of Posts and Telecommunications. Research interests include granular-ball computing, multi-granularity computing, graph coarsening, hypergraph learning, and graph representation learning.">
+  <meta property="og:title" content="Jinyuan Ni | Academic Homepage">
+  <meta property="og:description" content="Personal academic homepage of Jinyuan Ni.">
+  <meta property="og:type" content="website">
+  <title>Jinyuan Ni | Academic Homepage</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="Jinyuan Ni home"><span class="brand-mark">JN</span><span>JINYUAN NI</span></a>
+    <nav class="desktop-nav" aria-label="Main navigation">
+      <a href="#about" data-i18n="nav_about">About</a>
+      <a href="#research" data-i18n="nav_research">Research</a>
+      <a href="#publications" data-i18n="nav_publications">Publications</a>
+      <a href="#projects" data-i18n="nav_projects">Projects</a>
+      <a href="#awards" data-i18n="nav_awards">Awards</a>
+      <a href="#experience" data-i18n="nav_experience">Experience</a>
+    </nav>
+    <div class="header-actions">
+      <button class="lang-toggle" id="langToggle" type="button" aria-label="Switch language">中文</button>
+      <button class="menu-toggle" id="menuToggle" type="button" aria-label="Open navigation" aria-expanded="false"><span></span><span></span></button>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero section-wrap" id="home">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="eyebrow-dot"></span><span data-i18n="hero_eyebrow">ACADEMIC PROFILE · GRAPH INTELLIGENCE</span></div>
+        <h1>Jinyuan <span>Ni</span></h1>
+        <p class="hero-cn">倪锦园</p>
+        <p class="hero-role" data-i18n="hero_role">Ph.D. Candidate · Chongqing University of Posts and Telecommunications</p>
+        <p class="hero-intro" data-i18n="hero_intro">Researching multi-granularity granular-ball computing for graph representation learning, with an emphasis on structure-aware graph optimization and higher-order relation modeling.</p>
+        <div class="hero-tags">
+          <span>Granular-ball Computing</span><span>Graph Representation Learning</span><span>Hypergraph Learning</span>
+        </div>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#publications" data-i18n="hero_cta_publications">Explore Publications <span>↗</span></a>
+          <a class="button button-secondary" href="#research" data-i18n="hero_cta_research">Research Overview</a>
+        </div>
+        <div class="hero-meta">
+          <span><i class="meta-icon">⌖</i><span data-i18n="hero_location">Chongqing, China</span></span>
+          <span><i class="meta-icon">◎</i><span data-i18n="hero_status">Expected graduation: June 2027</span></span>
+        </div>
+      </div>
+      <div class="hero-visual" aria-label="Abstract multi-granularity graph illustration">
+        <div class="visual-glow"></div>
+        <svg class="graph-art" viewBox="0 0 560 470" role="img" aria-labelledby="graphTitle">
+          <title id="graphTitle">Multi-granularity graph structure illustration</title>
+          <defs>
+            <linearGradient id="lineGrad" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8fc4ff"/><stop offset="1" stop-color="#4e83c4"/></linearGradient>
+            <linearGradient id="ballGrad" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#d8ebff" stop-opacity=".95"/><stop offset="1" stop-color="#8ebdf0" stop-opacity=".38"/></linearGradient>
+            <filter id="softShadow"><feGaussianBlur stdDeviation="9"/></filter>
+          </defs>
+          <ellipse cx="285" cy="385" rx="185" ry="28" fill="#0d2a4d" opacity=".08" filter="url(#softShadow)"/>
+          <g stroke="url(#lineGrad)" stroke-width="2.2" opacity=".75" fill="none">
+            <path d="M104 198 L180 112 L278 142 L364 78 L453 156 L411 278 L305 324 L194 280 Z"/>
+            <path d="M180 112 L194 280 M278 142 L305 324 M364 78 L411 278 M104 198 L278 142 L453 156 M194 280 L411 278"/>
+            <path d="M104 198 L305 324 M180 112 L453 156 M278 142 L411 278" stroke-dasharray="5 8" opacity=".55"/>
+          </g>
+          <g fill="url(#ballGrad)" stroke="#75a8df" stroke-width="1.4">
+            <circle cx="180" cy="112" r="58"/><circle cx="364" cy="78" r="48"/><circle cx="411" cy="278" r="68"/><circle cx="194" cy="280" r="55"/>
+          </g>
+          <g fill="#fff" stroke="#3779bd" stroke-width="2.2">
+            <circle cx="104" cy="198" r="9"/><circle cx="180" cy="112" r="10"/><circle cx="278" cy="142" r="11"/><circle cx="364" cy="78" r="9"/><circle cx="453" cy="156" r="10"/><circle cx="411" cy="278" r="11"/><circle cx="305" cy="324" r="10"/><circle cx="194" cy="280" r="9"/>
+            <circle cx="232" cy="202" r="6"/><circle cx="333" cy="214" r="6"/><circle cx="142" cy="236" r="5"/><circle cx="378" cy="153" r="5"/>
+          </g>
+          <g fill="#173c65" font-family="Arial, sans-serif" font-size="12" font-weight="700">
+            <text x="122" y="48">COARSE GRAIN</text><text x="348" y="385">FINE STRUCTURE</text>
+          </g>
+          <g stroke="#9bc6ef" stroke-width="1.5" fill="none" opacity=".8"><circle cx="278" cy="218" r="145" stroke-dasharray="3 9"/><circle cx="278" cy="218" r="205" stroke-dasharray="2 11" opacity=".55"/></g>
+        </svg>
+        <div class="visual-caption"><span class="caption-line"></span><span data-i18n="visual_caption">Multi-granularity structure representation</span></div>
+      </div>
+    </section>
+
+    <section class="quick-stats section-wrap" aria-label="Profile highlights">
+      <div class="stat"><strong>7</strong><span data-i18n="stat_publications">Selected SCI journal publications</span></div>
+      <div class="stat"><strong>2</strong><span data-i18n="stat_scholarships">National Scholarships</span></div>
+      <div class="stat"><strong>6</strong><span data-i18n="stat_software">Software Copyrights</span></div>
+      <div class="stat"><strong>1</strong><span data-i18n="stat_patent">Invention Patent</span></div>
+    </section>
+
+    <section class="content-section section-wrap" id="about">
+      <div class="section-heading"><div><p class="section-kicker">01 / <span data-i18n="about_kicker">PROFILE</span></p><h2 data-i18n="about_title">About Me</h2></div><p class="section-side-note" data-i18n="about_side">A brief introduction and academic background</p></div>
+      <div class="about-grid">
+        <div class="about-main">
+          <p class="lead" data-i18n="about_lead">I am a Ph.D. candidate in Computer Science and Technology at Chongqing University of Posts and Telecommunications. My research focuses on granular-ball computing and graph representation learning for complex graph data.</p>
+          <p data-i18n="about_body">My work explores multi-granularity graph coarsening and refinement, hierarchical graph pooling, and structure-aware granular-ball hypergraph learning. I aim to develop efficient and structure-preserving methods that capture both local patterns and global topology in complex networks.</p>
+          <div class="interest-list" id="interestList">
+            <span>Granular-ball Computing</span><span>Multi-granularity Computing</span><span>Graph Coarsening</span><span>Hypergraph Learning</span><span>Graph Representation Learning</span>
+          </div>
+        </div>
+        <aside class="education-card">
+          <div class="card-label" data-i18n="education_label">EDUCATION</div>
+          <div class="timeline-item"><span class="timeline-year">2023 — 2027</span><strong data-i18n="edu_phd">Ph.D. · Computer Science and Technology</strong><span>Chongqing University of Posts and Telecommunications</span><small data-i18n="edu_phd_advisor">Advisors: Prof. Long Chen & Prof. Shuyin Xia</small></div>
+          <div class="timeline-item"><span class="timeline-year">2020 — 2023</span><strong data-i18n="edu_master">M.Eng. · Computer Technology</strong><span>Chongqing University of Technology</span><small data-i18n="edu_master_advisor">Advisor: Prof. Jianxun Zhang</small></div>
+          <div class="timeline-item"><span class="timeline-year">2015 — 2019</span><strong data-i18n="edu_bachelor">B.Eng. · Software Engineering</strong><span>Chongqing University of Technology</span><small data-i18n="edu_bachelor_advisor">Advisor: Prof. Xiaochuan Zhang</small></div>
+        </aside>
+      </div>
+    </section>
+
+    <section class="content-section section-wrap tinted" id="research">
+      <div class="section-heading"><div><p class="section-kicker">02 / <span data-i18n="research_kicker">RESEARCH</span></p><h2 data-i18n="research_title">Research Directions</h2></div><p class="section-side-note" data-i18n="research_side">From granular structures to graph intelligence</p></div>
+      <div class="research-grid">
+        <article class="research-card"><span class="research-number">01</span><div class="research-icon">◉</div><h3 data-i18n="research_1_title">Granular-ball Computing</h3><p data-i18n="research_1_desc">Adaptive granular representation and multi-scale information organization for complex data.</p></article>
+        <article class="research-card"><span class="research-number">02</span><div class="research-icon">⌘</div><h3 data-i18n="research_2_title">Multi-granularity Computing</h3><p data-i18n="research_2_desc">Hierarchical modeling that integrates coarse global structures with fine local patterns.</p></article>
+        <article class="research-card"><span class="research-number">03</span><div class="research-icon">⌁</div><h3 data-i18n="research_3_title">Graph Coarsening</h3><p data-i18n="research_3_desc">Efficient graph compression with topology and spectral structure preservation.</p></article>
+        <article class="research-card"><span class="research-number">04</span><div class="research-icon">⬡</div><h3 data-i18n="research_4_title">Hypergraph Learning</h3><p data-i18n="research_4_desc">Structure-aware construction and representation of multi-scale higher-order relations.</p></article>
+        <article class="research-card research-card-wide"><span class="research-number">05</span><div class="research-icon">✳</div><h3 data-i18n="research_5_title">Graph Representation Learning</h3><p data-i18n="research_5_desc">Learning expressive graph representations through granular-ball refinement, hierarchical pooling, and structural modeling.</p></article>
+      </div>
+      <div class="research-note"><strong data-i18n="research_framework_title">Research framework</strong><span data-i18n="research_framework">Multi-granularity structure construction → Graph coarsening and refinement → Hierarchical representation learning → Higher-order relation modeling</span></div>
+    </section>
+
+    <section class="content-section section-wrap" id="publications">
+      <div class="section-heading"><div><p class="section-kicker">03 / <span data-i18n="pub_kicker">SELECTED WORK</span></p><h2 data-i18n="pub_title">Publications</h2></div><p class="section-side-note" data-i18n="pub_side">Selected journal publications and early-access work</p></div>
+      <div class="pub-toolbar"><div class="pub-count"><strong>07</strong><span data-i18n="pub_count_label">selected SCI journal publications</span></div><div class="pub-filters" role="group" aria-label="Filter publications"><button class="filter-btn active" data-filter="all" data-i18n="filter_all">All</button><button class="filter-btn" data-filter="journal" data-i18n="filter_journal">Journal</button><button class="filter-btn" data-filter="early" data-i18n="filter_early">Early Access</button></div></div>
+      <div class="publication-list" id="publicationList">
+        <article class="publication" data-kind="journal"><div class="pub-year">2026</div><div class="pub-content"><div class="pub-badges"><span class="pub-type">JOURNAL</span><span class="pub-tag">SCI · JCR Q1</span></div><h3>Structure-aware granular-ball hypergraph learning</h3><p class="pub-authors"><strong>Jinyuan Ni</strong>, Shuyin Xia*, Guan Wang, Meng Yang, Long Chen, Yi Liu, and Yi Wang</p><p class="pub-venue"><em>Engineering Applications of Artificial Intelligence</em>, 181: 115428, 2026.</p><p class="pub-summary" data-i18n="pub1_summary">Structure-aware granular-ball hypergraph learning for adaptive multi-granularity higher-order relation modeling.</p></div></article>
+        <article class="publication" data-kind="journal"><div class="pub-year">2026</div><div class="pub-content"><div class="pub-badges"><span class="pub-type">JOURNAL</span><span class="pub-tag">SCI · JCR Q1</span></div><h3>Hierarchical granular-ball graph pooling via feature-structure coupling</h3><p class="pub-authors"><strong>Jinyuan Ni</strong>, Long Chen*, Gu Tang, Ning Yu, Wenyue Tang, Xinoyin Yi, and Shuyin Xia</p><p class="pub-venue"><em>Information Sciences</em>, 748: 123501, 2026.</p><p class="pub-summary" data-i18n="pub2_summary">Hierarchical graph pooling through feature-structure coupling and multi-granularity granular-ball representations.</p></div></article>
+        <article class="publication" data-kind="journal"><div class="pub-year">2026</div><div class="pub-content"><div class="pub-badges"><span class="pub-type">JOURNAL</span><span class="pub-tag">SCI · JCR Q1</span></div><h3>Multi-granularity spectral graph coarsening</h3><p class="pub-authors"><strong>Jinyuan Ni</strong>, Long Chen*, and Ning Yu</p><p class="pub-venue"><em>Information Sciences</em>, 726: 122748, 2026.</p><p class="pub-summary" data-i18n="pub3_summary">Spectral graph coarsening guided by multi-granularity structure and topology-aware optimization.</p></div></article>
+        <article class="publication" data-kind="journal"><div class="pub-year">2026</div><div class="pub-content"><div class="pub-badges"><span class="pub-type">JOURNAL</span><span class="pub-tag">SCI · JCR Q1</span></div><h3>Multi-granularity graph refinement via granular ball for graph classification</h3><p class="pub-authors"><strong>Jinyuan Ni</strong>, Shuyin Xia*, Yifan Guan, Gaojie Xu, Long Chen, Yi Liu, and Yi Wang</p><p class="pub-venue"><em>Neurocomputing</em>, 686: 133713, 2026.</p><p class="pub-summary" data-i18n="pub4_summary">Multi-granularity granular-ball refinement for graph-level representation and classification.</p></div></article>
+        <article class="publication" data-kind="journal"><div class="pub-year">2026</div><div class="pub-content"><div class="pub-badges"><span class="pub-type">JOURNAL</span><span class="pub-tag">SCI · JCR Q1</span></div><h3>Structure preserving graph coarsening via granular-ball decomposition for graph classification and regression</h3><p class="pub-authors"><strong>Jinyuan Ni</strong>, Shuyin Xia*, Guan Wang, Fan Chen, Long Chen, Yi Liu, and Yi Wang</p><p class="pub-venue"><em>IEEE Internet of Things Journal</em>, 13(23): 60894–60910, 2026.</p><p class="pub-summary" data-i18n="pub5_summary">Granular-ball decomposition for structure-preserving graph coarsening in classification and regression tasks.</p></div></article>
+        <article class="publication" data-kind="journal"><div class="pub-year">2027</div><div class="pub-content"><div class="pub-badges"><span class="pub-type">JOURNAL</span><span class="pub-tag">SCI · JCR Q1</span></div><h3>Granular-ball graph coarsening for graph representation learning</h3><p class="pub-authors"><strong>Jinyuan Ni</strong>, Long Chen*, Ning Yu, and Shuyin Xia</p><p class="pub-venue"><em>Information Sciences</em>, 761: 124198, 2027.</p><p class="pub-summary" data-i18n="pub6_summary">Granular-ball-based graph coarsening for graph representation learning.</p></div></article>
+        <article class="publication" data-kind="early"><div class="pub-year">2027</div><div class="pub-content"><div class="pub-badges"><span class="pub-type pub-type-early">EARLY ACCESS</span><span class="pub-tag">IEEE · SCI</span></div><h3>Semi-Supervised Multi-Granularity Hypergraph Refinement via Granular-ball Learning</h3><p class="pub-authors"><strong>Jinyuan Ni</strong>, Shuyin Xia*, Yifan Guan, Guan Wang, Long Chen, Yi Liu, and Yi Wang</p><p class="pub-venue"><em>IEEE Internet of Things Journal</em>, Early Access, 2027.</p><p class="pub-summary" data-i18n="pub7_summary">Semi-supervised hypergraph refinement based on multi-granularity granular-ball learning.</p></div></article>
+      </div>
+      <p class="editorial-note" data-i18n="pub_note">Publication records are presented according to the information currently verified. Early Access is labeled separately from volume-assigned publications. Please confirm final DOI and issue metadata before public launch.</p>
+    </section>
+
+    <section class="content-section section-wrap tinted" id="projects">
+      <div class="section-heading"><div><p class="section-kicker">04 / <span data-i18n="projects_kicker">RESEARCH SUPPORT</span></p><h2 data-i18n="projects_title">Projects</h2></div><p class="section-side-note" data-i18n="projects_side">Research funding and project experience</p></div>
+      <div class="project-list">
+        <article class="project-card"><div class="project-year">2025.12 — 2026.12</div><div><span class="project-status" data-i18n="project_host">Principal Investigator</span><h3 data-i18n="project1_title">Doctoral Innovation Talent Program, Chongqing University of Posts and Telecommunications</h3><p data-i18n="project1_desc">Research on Graph Representation Learning Methods Based on Multi-Granularity Granular Balls.</p><small>No. BYJS202512</small></div></article>
+        <article class="project-card"><div class="project-year">2022.07 — 2023.06</div><div><span class="project-status" data-i18n="project_host">Principal Investigator</span><h3 data-i18n="project2_title">Chongqing Graduate Research Innovation Project</h3><p data-i18n="project2_desc">Research project on a low-resolution facial expression recognition system based on a wide residual network.</p><small>No. CYS22663</small></div></article>
+        <article class="project-card"><div class="project-year">2023.01 — 2025.12</div><div><span class="project-status project-status-muted" data-i18n="project_participant">Participant</span><h3 data-i18n="project3_title">National Natural Science Foundation of China — Excellent Young Scientists Fund</h3><p data-i18n="project3_desc">Participated in the research project.</p><small>No. 62222601</small></div></article>
+      </div>
+    </section>
+
+    <section class="content-section section-wrap" id="awards">
+      <div class="section-heading"><div><p class="section-kicker">05 / <span data-i18n="awards_kicker">RECOGNITION</span></p><h2 data-i18n="awards_title">Awards & Achievements</h2></div><p class="section-side-note" data-i18n="awards_side">Selected honors and intellectual property</p></div>
+      <div class="achievement-grid">
+        <div class="achievement-card"><span class="achievement-icon">✦</span><strong>2×</strong><h3 data-i18n="award1_title">National Scholarship</h3><p data-i18n="award1_desc">Doctoral and master's stages</p></div>
+        <div class="achievement-card"><span class="achievement-icon">🏆</span><strong>10</strong><h3 data-i18n="award2_title">Competition Awards</h3><p data-i18n="award2_desc">8 national-level and 2 provincial-level awards</p></div>
+        <div class="achievement-card"><span class="achievement-icon">⌘</span><strong>6</strong><h3 data-i18n="award3_title">Software Copyrights</h3><p data-i18n="award3_desc">Registered software copyrights</p></div>
+        <div class="achievement-card"><span class="achievement-icon">◇</span><strong>1</strong><h3 data-i18n="award4_title">Invention Patent</h3><p data-i18n="award4_desc">Third inventor · 2024</p></div>
+      </div>
+      <div class="patent-line"><div><span class="card-label" data-i18n="ip_label">INTELLECTUAL PROPERTY</span><h3 data-i18n="patent_title">A granular-ball graph coarsening classification method, system, device and medium</h3><p data-i18n="patent_desc">Invention patent application · No. 2024117611468 · Third inventor</p></div><span class="patent-mark">IP</span></div>
+      <div class="software-list"><span>6 registered software copyrights</span></div>
+    </section>
+
+    <section class="content-section section-wrap tinted" id="experience">
+      <div class="section-heading"><div><p class="section-kicker">06 / <span data-i18n="experience_kicker">BACKGROUND</span></p><h2 data-i18n="experience_title">Experience & Service</h2></div><p class="section-side-note" data-i18n="experience_side">Industry practice and academic service</p></div>
+      <div class="experience-grid">
+        <div><h3 class="subsection-title" data-i18n="internship_title">Industry Experience</h3>
+          <div class="experience-item"><span>2024.10 — 2025.10</span><strong>Ant Group</strong><em data-i18n="role_ant">Algorithm Research Intern</em><p data-i18n="desc_ant">Graph neural networks, multi-granularity graph modeling, and financial risk analysis.</p></div>
+          <div class="experience-item"><span>2022.07 — 2023.03</span><strong>Seven Robotics Co., Ltd.</strong><em data-i18n="role_robot">Algorithm Intern</em><p data-i18n="desc_robot">Robot condition monitoring, multi-source sensor data processing, and anomaly detection.</p></div>
+          <div class="experience-item"><span>2021.07 — 2021.12</span><strong>Chongqing Feima Innovation Institute</strong><em data-i18n="role_cv">Algorithm Intern</em><p data-i18n="desc_cv">Computer vision, feature learning, and intelligent image analysis.</p></div>
+          <div class="experience-item"><span>2019.07 — 2020.06</span><strong>Chongqing Dele Co., Ltd.</strong><em data-i18n="role_dev">R&D Intern</em><p data-i18n="desc_dev">Software system requirements, functional design, and testing.</p></div>
+        </div>
+        <div class="service-panel"><h3 class="subsection-title" data-i18n="service_title">Academic Service</h3><p data-i18n="service_desc">Reviewer for international conferences and journals in artificial intelligence, data mining, and knowledge engineering.</p><div class="service-tags"><span>AAAI</span><span>KDD</span><span>IJCAI</span><span>TKDE</span><span>EAAI</span><span>Information Sciences</span><span>KBS</span><span>IPM</span><span>BSPC</span><span>IEEE/CAA JAS</span></div><div class="skills-box"><h4 data-i18n="skills_title">Research & Technical Skills</h4><p>Python · PyTorch · DGL · Linux · Graph Neural Networks · Deep Learning</p><p data-i18n="english_skill">CET-6 · Academic paper reading, writing, and communication in English</p></div></div>
+      </div>
+    </section>
+
+    <section class="content-section section-wrap" id="profiles">
+      <div class="section-heading"><div><p class="section-kicker">07 / <span data-i18n="profiles_kicker">CONNECT</span></p><h2 data-i18n="profiles_title">Academic Profiles</h2></div><p class="section-side-note" data-i18n="profiles_side">Research identity and academic links</p></div>
+      <div class="profile-links">
+        <div class="profile-link"><span class="profile-symbol">G</span><div><strong>Google Scholar</strong><small data-i18n="profile_pending">Profile URL to be added after verification</small></div><span class="profile-arrow">↗</span></div>
+        <div class="profile-link"><span class="profile-symbol dblp">D</span><div><strong>DBLP</strong><small data-i18n="profile_pending">Profile URL to be added after verification</small></div><span class="profile-arrow">↗</span></div>
+        <div class="profile-link"><span class="profile-symbol orcid">iD</span><div><strong>ORCID</strong><small data-i18n="profile_pending">Profile URL to be added after verification</small></div><span class="profile-arrow">↗</span></div>
+        <div class="profile-link"><span class="profile-symbol rg">RG</span><div><strong>ResearchGate</strong><small data-i18n="profile_pending">Profile URL to be added after verification</small></div><span class="profile-arrow">↗</span></div>
+      </div>
+      <div class="contact-note"><div><span class="card-label" data-i18n="contact_label">CONTACT</span><h3 data-i18n="contact_title">Academic collaboration & communication</h3><p data-i18n="contact_desc">Contact details will be published after confirmation.</p></div><span class="contact-symbol">✉</span></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-quote">“Doing what you like is freedom. Liking what you do is happiness.”</div>
+    <div class="footer-bottom"><span>© <span id="yearNow"></span> Jinyuan Ni</span><span data-i18n="footer_note">Personal Academic Website · Built with care</span><a href="#home" data-i18n="back_top">Back to top ↑</a></div>
+  </footer>
+  <script src="assets/site.js"></script>
+</body>
+</html>

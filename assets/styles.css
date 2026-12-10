@@ -15,7 +15,23 @@
 @media(max-width:420px){.page-width{width:calc(100% - 34px)}.header-inner{width:calc(100% - 30px)}.hero h1{font-size:39px}.hero-intro{font-size:13px}.highlights{grid-template-columns:repeat(2,1fr)}.highlight:nth-child(2),.highlight:nth-child(4){border-right:0}.highlight:nth-child(3){border-right:1px solid var(--line)}.highlight:nth-child(4){padding-left:14px}.highlight:last-child{grid-column:1/-1;border-top:1px solid var(--line);padding-top:14px}.honor-grid{grid-template-columns:1fr 1fr}.internship-head{align-items:flex-start;flex-direction:column;gap:1px}.future-mark{display:none}}
 
 
+/* =========================================================
+   字体优化补丁：在原有样式基础上适度放大文字
+   保留原页面布局、照片尺寸、颜色及中英文切换
+   ========================================================= */
 
+/* 全局基础字号 */
+body {
+  font-size: 16px;
+}
+
+/* 顶部导航 */
+.brand-name strong { font-size: 15px; }
+.brand-name small { font-size: 10px; }
+.main-nav a { font-size: 13px; }
+.language-toggle { font-size: 12px; }
+
+/* 首页个人信息 */
 .eyebrow { font-size: 11px; }
 .hero h1 { font-size: clamp(44px, 5.2vw, 66px); }
 .hero h1 span { font-size: clamp(27px, 3.1vw, 37px); }

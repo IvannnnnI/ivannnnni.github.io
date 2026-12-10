@@ -1,32 +1,30 @@
-# 倪锦园个人学术主页（第一版）
+# 倪锦园个人学术主页（中英文双语）
 
-这是一个无需后端、可直接部署到 GitHub Pages 的静态学术主页。页面采用中英文切换、响应式布局，包含个人简介、教育经历、研究方向、论文、科研项目、荣誉与知识产权、产业实践、学术服务和学术主页链接等板块。
+本版本参考了学术主页常见的信息组织方式：个人简介、教育背景、研究方向、代表性论文、科研项目、荣誉奖励、实习经历、学术服务和联系方式。整体采用简洁的高校学术主页风格，并保留中英文切换。
 
 ## 文件结构
 
-- `index.html`：网站首页内容
-- `assets/styles.css`：页面样式与响应式布局
-- `assets/site.js`：中英文切换、论文筛选和移动端导航
-- `assets/favicon.svg`：网站图标
+- `index.html`：主页内容
+- `404.html`：中英文 404 页面
 - `robots.txt`：搜索引擎抓取规则
-- `404.html`：未找到页面
+- `assets/styles.css`：页面样式与响应式布局
+- `assets/site.js`：中英文切换、移动端导航与导航高亮
+- `assets/profile.webp`：个人照片
+- `assets/favicon.svg`：网站图标
 
-## 发布方式（GitHub Pages）
+## 更新 GitHub Pages
 
-1. 将本项目中的所有文件和 `assets` 文件夹上传到仓库根目录。
-2. 打开仓库 Settings → Pages，选择从 `main` 分支的根目录部署（Deploy from a branch / `main` / `/(root)`）。
-3. 等待 GitHub Pages 完成部署，先用 `https://ivannnnni.github.io` 检查网站。
-4. 在 Settings → Pages → Custom domain 中填写 `jinyuanni.cn` 并保存，再按阿里云 DNS 控制台的指引配置记录。
-5. DNS 生效后，在 GitHub Pages 设置中启用 Enforce HTTPS。
+1. 解压网站 ZIP 文件。
+2. 打开 GitHub 仓库 `ivannnnni.github.io`。
+3. 选择 `Add file` → `Upload files`。
+4. 将解压目录中的 `index.html`、`404.html`、`robots.txt`、`README_CN.md` 和 `assets` 文件夹拖入上传区域。保留仓库中原有的 `CNAME` 文件，不要删除或覆盖。
+5. 点击 `Commit changes` 提交。
+6. 等待 GitHub Pages 部署完成后访问 `https://jinyuanni.cn/`。
 
-## 上线前建议核对
+请上传解压后的文件，不要只上传 ZIP。若仓库中已有同名文件，GitHub 会提示替换；确认后再提交。
 
-- 确认7篇代表性论文的作者顺序、DOI、Early Access 状态和卷期信息。
-- Google Scholar、DBLP、ORCID、ResearchGate 链接目前留待补充，避免链接到错误的同名作者。
-- 头像目前为原创图形化示意，不是真人照片；可在确认后替换。
-- 联系邮箱和其他联系方式暂未公开，可在确认后添加。
-- 如需公开论文 PDF，请先确认版权及期刊自存档政策。
+## 内容说明
 
-## 维护
+个人简介、教育经历、论文、项目、荣誉、实习、学术服务与技能信息依据用户提供的简历整理。电话、出生年月、政治面貌及详细居住地址未放入公开网页。论文标题与作者列表保留英文书目信息；页面正文支持中文和英文切换。
 
-后续更新论文、项目、新闻或个人链接时，修改对应 HTML 内容即可。也可以把需要更新的文字或资料交给维护者处理。
+正式发布前建议再次核对论文卷期、Early Access 状态、影响因子及期刊分区等动态信息。

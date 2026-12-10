@@ -60,8 +60,13 @@ body {
 .education-block h3 { font-size: 24px; }
 .education-date { font-size: 16.5px; }
 .education-item strong { font-size: 21px; }
-.education-item > span:not(.education-date) { font-size: 18px; }
-.education-item small { font-size: 16.5px; }
+.education-item > span:not(.education-date) {
+  font-size: 20px;
+}
+
+.education-item small {
+  font-size: 18px;
+}
 
 /* 研究方向 */
 .research-index { font-size: 31.5px; }

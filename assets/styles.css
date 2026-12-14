@@ -205,4 +205,75 @@ body {
 
 
 
+/* ==========================================
+   教育背景：博士、硕士、本科横向三栏排列
+   ========================================== */
+
+#about .education-block {
+    display: grid !important;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 22px;
+    align-items: stretch;
+}
+
+/* 教育背景标题独占一行 */
+#about .education-block h3 {
+    grid-column: 1 / -1;
+    margin-bottom: 0;
+}
+
+/* 三个教育经历分别展示 */
+#about .education-item {
+    min-width: 0;
+    border: 1px solid #e3eaf0 !important;
+    border-top: 3px solid #6a9bb8 !important;
+    border-radius: 10px;
+    padding: 20px !important;
+    margin: 0;
+    background: #ffffff;
+}
+
+/* 取消原来的纵向时间轴圆点 */
+#about .education-item::before {
+    display: none;
+}
+
+/* 时间 */
+#about .education-date {
+    display: block;
+    margin-bottom: 12px;
+}
+
+/* 学历 */
+#about .education-item strong {
+    display: block;
+    margin-bottom: 10px;
+}
+
+/* 学校 */
+#about .education-item > span:not(.education-date) {
+    display: block;
+    line-height: 1.7;
+}
+
+/* 导师 */
+#about .education-item small {
+    display: block;
+    margin-top: 10px;
+}
+
+/* 平板：两栏 */
+@media (max-width: 900px) {
+    #about .education-block {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+/* 手机：单栏 */
+@media (max-width: 600px) {
+    #about .education-block {
+        grid-template-columns: 1fr;
+    }
+}
+
 

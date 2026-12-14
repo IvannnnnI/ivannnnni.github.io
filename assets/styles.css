@@ -350,7 +350,19 @@ body {
 
 
 
+/* 调整个人主页头像尺寸 */
+.hero-portrait {
+    width: 260px !important;
+    height: 260px !important;
+}
 
+/* 手机端头像尺寸 */
+@media (max-width: 768px) {
+    .hero-portrait {
+        width: 210px !important;
+        height: 210px !important;
+    }
+}
 
 
 

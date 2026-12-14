@@ -332,7 +332,20 @@ body {
 
 
 
+/* 删除头像下方的装饰横线 */
+.hero-portrait::before,
+.hero-portrait::after,
+.portrait-backdrop::before,
+.portrait-backdrop::after {
+    display: none !important;
+    content: none !important;
+}
 
+/* 删除头像下方可能残留的说明或装饰元素 */
+.portrait-caption,
+.hero-portrait-caption {
+    display: none !important;
+}
 
 
 

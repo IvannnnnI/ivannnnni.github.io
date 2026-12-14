@@ -347,22 +347,18 @@ body {
     display: none !important;
 }
 
+/* 调整头像照片显示比例，让人物看起来更远 */
+.hero-portrait img {
+    object-fit: contain !important;
+    object-position: center center !important;
+}
 
-
-
-/* 调整个人主页头像尺寸 */
 .hero-portrait {
-    width: 260px !important;
-    height: 260px !important;
+    background-color: #087db8;
 }
 
-/* 手机端头像尺寸 */
-@media (max-width: 768px) {
-    .hero-portrait {
-        width: 210px !important;
-        height: 210px !important;
-    }
-}
+
+
 
 
 

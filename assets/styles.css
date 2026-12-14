@@ -174,8 +174,9 @@ body {
   .pub-venue { font-size: 16.5px; }
 }
 
-#about .about-text .section-lead {
-    font-weight: 400 !important;
+/* 个人简介：重点内容加粗 */
+#about .about-text .section-lead strong {
+    font-weight: 700 !important;
 }
 
 

@@ -180,3 +180,29 @@ body {
 }
 
 
+/* =================================================
+   个人简介与教育背景：改为上下独立布局
+   ================================================= */
+
+/* 个人简介和教育背景上下排列 */
+#about .about-layout {
+    grid-template-columns: 1fr;
+    gap: 36px;
+}
+
+/* 教育背景独立展示 */
+#about .education-block {
+    border-left: none;
+    padding-left: 0;
+    border-top: 1px solid #dce4ec;
+    padding-top: 28px;
+}
+
+/* 教育背景标题 */
+#about .education-block h3 {
+    margin-bottom: 24px;
+}
+
+
+
+

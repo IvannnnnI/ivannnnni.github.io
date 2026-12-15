@@ -536,7 +536,32 @@ body {
 
 
 
+/* ========================================
+   科研项目：项目名称与编号统一优化
+   ======================================== */
 
+/* 项目名称与项目编号统一字号、颜色 */
+.project-item h3,
+.project-item small {
+    font-size: 22.5px !important;
+    color: #263f59 !important;
+    line-height: 1.7;
+}
+
+/* 项目编号保持适中字重 */
+.project-item small {
+    font-weight: 500;
+    display: inline-block;
+    margin-top: 5px;
+}
+
+/* 手机端适配 */
+@media (max-width: 780px) {
+    .project-item h3,
+    .project-item small {
+        font-size: 18px !important;
+    }
+}
 
 
 

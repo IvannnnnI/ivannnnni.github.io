@@ -485,7 +485,12 @@ body {
 }
 
 
-
+/* 统一 Early Access 标签与 JOURNAL 的颜色 */
+.pub-status.status-early {
+    border-color: #dce8f1;
+    color: #5a7d9a;
+    background: transparent;
+}
 
 
 

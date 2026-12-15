@@ -449,3 +449,24 @@ body {
         min-height: 38px;
     }
 }
+
+/* 个人简介正文：加深字体颜色，提高阅读舒适度 */
+.about-text p {
+    color: #46566a !important;
+}
+
+/* 个人简介重点文字 */
+.about-text strong {
+    color: #263f59 !important;
+}
+
+
+
+
+
+
+
+
+
+
+

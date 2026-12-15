@@ -360,6 +360,75 @@ body {
 
 
 
+/* ==========================================
+   首页三个按钮：恢复边框、背景及悬停效果
+   ========================================== */
+
+.hero-actions {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 26px;
+}
+
+.hero-actions .btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 46px;
+    padding: 10px 17px;
+    border: 1px solid #dfe6ed;
+    border-radius: 7px;
+    font-size: 18px;
+    line-height: 1.4;
+    font-weight: 700;
+    text-decoration: none;
+    transition: all .2s ease;
+}
+
+/* 深蓝色主按钮：查看代表成果 */
+.hero-actions .btn-primary {
+    background: #173858;
+    color: #ffffff;
+    border-color: #173858;
+    box-shadow: 0 6px 18px rgba(23,56,88,.12);
+}
+
+/* 白色次按钮：个人简介、研究方向 */
+.hero-actions .btn-secondary {
+    background: #ffffff;
+    color: #344b63;
+    border-color: #dfe6ed;
+}
+
+/* 鼠标悬停 */
+.hero-actions .btn:hover {
+    transform: translateY(-2px);
+}
+
+.hero-actions .btn-primary:hover {
+    background: #214d73;
+    border-color: #214d73;
+}
+
+.hero-actions .btn-secondary:hover {
+    background: #f5f8fb;
+    border-color: #b8c9d8;
+}
+
+/* 手机端适配 */
+@media (max-width: 600px) {
+    .hero-actions {
+        gap: 10px;
+    }
+
+    .hero-actions .btn {
+        font-size: 16px;
+        padding: 9px 13px;
+    }
+}
+
 
 
 

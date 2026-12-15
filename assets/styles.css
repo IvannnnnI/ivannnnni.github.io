@@ -462,7 +462,27 @@ body {
 
 
 
+/* 教育背景：统一加深文字颜色 */
 
+/* 日期 */
+#about .education-date {
+    color: #65788b !important;
+}
+
+/* 学位名称 */
+#about .education-item strong {
+    color: #263f59 !important;
+}
+
+/* 学校名称 */
+#about .education-item > span:not(.education-date) {
+    color: #46566a !important;
+}
+
+/* 导师信息 */
+#about .education-item small {
+    color: #65788b !important;
+}
 
 
 

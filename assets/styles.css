@@ -358,93 +358,94 @@ body {
 }
 
 
+/* ==================================================
+   首页三个导航按钮最终版
+   顺序：个人简介 → 查看代表成果 → 研究方向
+   ================================================== */
 
-
-/* ==========================================
-   首页三个按钮：恢复边框、背景及悬停效果
-   ========================================== */
-
+/* 三个按钮横向排列 */
 .hero-actions {
-    display: flex;
-    align-items: center;
-    flex-wrap: wrap;
-    gap: 12px;
+    display: flex !important;
+    flex-direction: row !important;
+    flex-wrap: nowrap !important;
+    align-items: center !important;
+    justify-content: flex-start !important;
+    gap: 12px !important;
     margin-top: 26px;
 }
 
-.hero-actions .btn {
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
+/* 三个按钮统一基础样式 */
+.hero-actions > a.btn {
+    display: inline-flex !important;
+    flex: 0 0 auto !important;
+    align-items: center !important;
+    justify-content: center !important;
+    white-space: nowrap !important;
     min-height: 46px;
     padding: 10px 17px;
-    border: 1px solid #dfe6ed;
-    border-radius: 7px;
-    font-size: 18px;
+    border: 1px solid #dfe6ed !important;
+    border-radius: 7px !important;
+    font-size: 18px !important;
     line-height: 1.4;
-    font-weight: 700;
-    text-decoration: none;
+    font-weight: 700 !important;
+    text-decoration: none !important;
     transition: all .2s ease;
+    box-sizing: border-box;
 }
 
-/* 深蓝色主按钮：查看代表成果 */
-.hero-actions .btn-primary {
-    background: #173858;
-    color: #ffffff;
-    border-color: #173858;
+/* 第一个按钮：个人简介（深蓝色主按钮） */
+.hero-actions > a.btn:nth-child(1) {
+    order: 1;
+    color: #ffffff !important;
+    background: #173858 !important;
+    border-color: #173858 !important;
     box-shadow: 0 6px 18px rgba(23,56,88,.12);
 }
 
-/* 白色次按钮：个人简介、研究方向 */
-.hero-actions .btn-secondary {
-    background: #ffffff;
-    color: #344b63;
-    border-color: #dfe6ed;
+/* 第二个按钮：查看代表成果（白色描边） */
+.hero-actions > a.btn:nth-child(2) {
+    order: 2;
+    color: #344b63 !important;
+    background: #ffffff !important;
+    border-color: #dfe6ed !important;
+    box-shadow: none !important;
 }
 
-/* 鼠标悬停 */
-.hero-actions .btn:hover {
+/* 第三个按钮：研究方向（白色描边） */
+.hero-actions > a.btn:nth-child(3) {
+    order: 3;
+    color: #344b63 !important;
+    background: #ffffff !important;
+    border-color: #dfe6ed !important;
+    box-shadow: none !important;
+}
+
+/* 鼠标悬停效果 */
+.hero-actions > a.btn:hover {
     transform: translateY(-2px);
 }
 
-.hero-actions .btn-primary:hover {
-    background: #214d73;
-    border-color: #214d73;
+.hero-actions > a.btn:nth-child(1):hover {
+    color: #ffffff !important;
+    background: #214d73 !important;
+    border-color: #214d73 !important;
 }
 
-.hero-actions .btn-secondary:hover {
-    background: #f5f8fb;
-    border-color: #b8c9d8;
+.hero-actions > a.btn:nth-child(2):hover,
+.hero-actions > a.btn:nth-child(3):hover {
+    background: #f5f8fb !important;
+    border-color: #b8c9d8 !important;
 }
 
 /* 手机端适配 */
 @media (max-width: 600px) {
     .hero-actions {
-        gap: 10px;
+        gap: 6px !important;
     }
 
-    .hero-actions .btn {
-        font-size: 16px;
-        padding: 9px 13px;
+    .hero-actions > a.btn {
+        font-size: 13px !important;
+        padding: 7px 8px;
+        min-height: 38px;
     }
 }
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-

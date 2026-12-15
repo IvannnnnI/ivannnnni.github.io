@@ -493,5 +493,8 @@ body {
 }
 
 
-
+/* 科研项目：日期统一保持在一行 */
+.project-date {
+    white-space: nowrap;
+}
 
